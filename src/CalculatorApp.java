@@ -127,7 +127,7 @@ public class CalculatorApp extends JFrame {
         return calculate(num1, num2, op);
     }
 
-    // Perform calculation
+    
     private double calculate(double num1, double num2, String op) {
         switch (op) {
             case "+": return num1 + num2;
