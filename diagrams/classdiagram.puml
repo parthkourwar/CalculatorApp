@@ -1,0 +1,22 @@
+@startuml
+
+class CalculatorApp {
+    - JTextField display
+    - boolean startNewNumber
+    --
+    + CalculatorApp()
+    + main(String[] args)
+    - evalExpression(String expr) : double
+    - calculate(double, double, String) : double
+}
+
+class ButtonClickListener {
+    - String value
+    + ButtonClickListener(String value)
+    + actionPerformed(ActionEvent e)
+}
+
+CalculatorApp "1" *-- "many" ButtonClickListener : creates
+
+@enduml
+

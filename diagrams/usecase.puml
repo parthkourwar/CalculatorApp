@@ -1,0 +1,10 @@
+@startuml
+actor User
+usecase "Perform Calculation" as UC1
+usecase "Clear Screen" as UC2
+usecase "Backspace" as UC3
+
+User --> UC1
+User --> UC2
+User --> UC3
+@enduml

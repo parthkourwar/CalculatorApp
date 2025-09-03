@@ -1,0 +1,23 @@
+@startuml
+actor User
+participant "CalculatorGUI" as GUI
+participant "JTextField (Display)" as Display
+participant "CalculatorLogic" as Logic
+
+User -> GUI : Press Number Button (e.g., 5)
+GUI -> Display : Show "5"
+
+User -> GUI : Press Operator Button (e.g., +)
+GUI -> Display : Show "5+"
+
+User -> GUI : Press Number Button (e.g., 3)
+GUI -> Display : Show "5+3"
+
+User -> GUI : Press "=" Button
+GUI -> Logic : Evaluate("5+3")
+Logic --> GUI : Result = 8
+GUI -> Display : Show "8"
+
+User -> GUI : Press "Backspace"
+GUI -> Display : Remove last character
+@enduml
